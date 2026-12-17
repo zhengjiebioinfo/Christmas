@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+*.log
+.env*
+preview*.png
+snow-post.zip
+.agents/
