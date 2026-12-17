@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061c40">
+<title>雪夜邮局 · Merry Christmas</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="scene"><button id="star" aria-label="点亮树顶星星"></button></div>
+<canvas aria-hidden="true"></canvas>
+<header>
+<div class="brand"><svg viewBox="0 0 44 40"><path d="M3 14h36v23H3zM3 15l18 13 18-13M3 36l13-12m23 12L26 24"/><path fill="#ffda86" d="m21 1 2 5 6 1-5 4 1 5-4-3-5 3 1-5-4-4 6-1Z"/></svg>雪夜邮局</div>
+<button id="sound" aria-label="音乐" aria-pressed="false" title="音乐盒"><svg viewBox="0 0 24 24"><path d="M9 17V6l11-3v12M9 10l11-3"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="16" rx="3" ry="2.5"/></svg></button>
+<button id="share" aria-label="分享网页"><svg viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg><span>分享</span></button>
+</header>
+<main>
+<h1>Merry<br>Christmas</h1>
+<p>愿今夜的雪，捎去我的祝福</p>
+<button class="red" id="write"><svg viewBox="0 0 24 24"><path d="M2 5h20v15H2zM2 6l10 8 10-8"/></svg>写下祝福</button>
+</main>
+<section aria-label="飘落的礼物"></section>
+<footer><button id="random"><svg viewBox="0 0 24 24"><path d="M2 8h20v4H2zM4 12v9h16v-9M12 8v13M12 8C0 8 7-4 12 8c5-12 12 0 0 0Z"/></svg>点击飘落的礼物，拆开祝福</button></footer>
+<dialog>
+<button id="close" aria-label="关闭">×</button>
+<form>
+<h2>寄出一份祝福</h2>
+<textarea required maxlength="160" placeholder="想对收到礼物的人说些什么？" aria-label="祝福内容"></textarea>
+<input maxlength="16" placeholder="署名（可匿名）" aria-label="署名">
+<small>所有来访的朋友都能拆开这份礼物</small>
+<button class="red">寄往雪夜</button>
+</form>
+<article hidden>
+<h2>圣诞快乐</h2>
+<blockquote></blockquote>
+<p></p>
+<button class="red" id="next">再拆一份</button>
+</article>
+</dialog>
+<output role="status"></output>
+<script type="module" src="/main.js"></script>
+</body></html>

@@ -1,0 +1,8 @@
+node_modules
+dist
+data
+.git
+.agents
+.env*
+*.log
+preview*.png
